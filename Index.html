@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSchool_Y
+        CAP_Reward - Ubah Sampah Menjadi Prestasi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for interactive analytics simulation -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar styling for technical documentation */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        /* Android Phone Frame extra styling */
+        .phone-bezel {
+            box-shadow: 0px 25px 50px -12px rgba(0, 0, 0, 0.25), inset 0 0 4px 2px rgba(255,255,255,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="flex flex-col min-h-screen justify-center items-center" style="background-image: linear-gradient(rgba(2, 6, 23, 0.35), rgba(2, 6, 23, 0.35)), url('https://img.magnific.com/free-photo/beautiful-landscape-from-magazine-coming-life_23-2151158502.jpg?semt=ais_hybrid&w=740&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+    
+    <!-- LEFT SIDE: INTERACTIVE ANDROID EMULATOR (NOW FULL SCREEN) -->
+    <div class="w-full min-h-screen p-4 lg:p-8 flex flex-col items-center justify-center relative overflow-hidden">
+        <!-- Environmental Background Deco Patterns -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-emerald-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-sky-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+        
+        <!-- Interactive Controls above Phone -->
+        <div class="text-center mb-6 z-10 w-full max-w-sm">
+            <h1 class="text-2xl font-bold text-emerald-400 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-leaf"></i> EcoSchool Reward
+            </h1>
+            <p class="text-xs text-slate-400 mt-1 flex items-center justify-center gap-1.5">Slogan: <span class="text-emerald-300 italic">"Caring About Waste"</span> <i class="fa-solid fa-recycle text-emerald-400 animate-spin" style="animation-duration: 8s;"></i></p>
+            <div class="mt-2 text-[10px] bg-emerald-950/50 border border-emerald-800/50 px-3 py-1.5 rounded-full inline-block text-emerald-300">
+                <i class="fa-solid fa-circle-info mr-1"></i> SELAMAT DATANG DI PENGELOLAHAN SAMPAH SEKOLAH_YCAP!
+            </div>
+        </div>
+
+        <!-- Android Mockup Outer Bezel -->
+        <div class="phone-bezel w-[370px] h-[780px] bg-slate-900 rounded-[50px] p-3 border-4 border-slate-700 flex flex-col relative shrink-0">
+            <!-- Camera Notch -->
+            <div class="absolute top-5 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-full z-50 flex items-center justify-center">
+                <div class="w-3 h-3 bg-slate-800 rounded-full mr-4"></div>
+                <div class="w-20 h-1.5 bg-slate-900 rounded-full"></div>
+            </div>
+
+            <!-- Phone Screen Area -->
+            <div class="w-full h-full bg-slate-50 rounded-[38px] overflow-hidden flex flex-col relative select-none">
+                
+                <!-- Android Status Bar -->
+                <div class="h-10 bg-emerald-600 text-white flex justify-between items-center px-6 pt-3 text-xs z-40 shrink-0 font-semibold">
+                    <span id="phone-time">10:00</span>
+                    <div class="flex items-center gap-1.5">
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-battery-three-quarters"></i>
+                    </div>
+                </div>
+
+                <!-- SCREEN: Splash Screen (Initial View) -->
+                <div id="screen-splash" class="absolute inset-0 bg-gradient-to-br from-emerald-600 via-emerald-500 to-sky-600 text-white flex flex-col items-center justify-between p-8 z-50 transition-all duration-500">
+                    <div class="my-auto flex flex-col items-center text-center">
+                        <!-- Animated Green/Eco Logo Circle -->
+                        <div class="w-24 h-24 bg-white/15 backdrop-blur-md rounded-full flex items-center justify-center shadow-lg relative mb-4 border border-white/20 animate-pulse">
+                            <i class="fa-solid fa-leaf text-4xl text-white"></i>
+                            <div class="absolute -bottom-1 -right-1 w-9 h-9 bg-sky-400 rounded-full flex items-center justify-center text-white text-xs shadow">
+                                <i class="fa-solid fa-recycle"></i>
+                            </div>
+                        </div>
+                        <h2 class="text-2xl font-extrabold tracking-tight">EcoSchool</h2>
+                        <span class="text-sm font-medium opacity-90 tracking-widest bg-emerald-700/40 px-3 py-0.5 rounded-full mt-1 border border-white/10">REWARD</span>
+                        <p class="text-emerald-100 text-xs font-semibold mt-3 tracking-wide max-w-[240px] italic">
+                            "Ubah Sampah Menjadi Prestasi"
+                        </p>
+                    </div>
+
+                    <div class="w-full space-y-4">
+                        <!-- User Role Simulation Selectors Grouped by School Level with Avatar Upload -->
+                        <div class="bg-white/10 p-3 rounded-2xl border border-white/20 backdrop-blur-sm space-y-2.5">
+                            <p class="text-[10px] text-center text-emerald-100 font-bold tracking-wide uppercase">Pendaftaran Akun & Simulasi Masuk</p>
+                            
+                            <div class="space-y-2 text-xs text-left">
+                                <!-- SMK (Kelas 10-12) Dropdown Selector -->
+                                <div>
+                                    <label class="block text-[10px] text-emerald-200 font-bold mb-1"><i class="fa-solid fa-user-graduate mr-1"></i>Siswa SMK (Kelas 10 - 12):</label>
+                                    <select id="select-smk-student" onchange="launchAppFromSelect(this.value)" class="w-full bg-slate-900 text-white border border-emerald-500/30 rounded-xl p-1.5 text-[11px] focus:outline-none focus:border-emerald-400">
+                                        <option value="" disabled selected>-- Pilih Siswa SMK --</option>
+                                        <option value="Enjel Gloria Putri Dimara|Class 12">Enjel Gloria Putri Dimara (Class 12)</option>
+                                        <option value="Inggrid Sintike Kaloli|Class 12">Inggrid Sintike Kaloli (Class 12)</option>
+                                        <option value="Nataniel Simon Dimara|Class 12">Nataniel Simon Dimara (Class 12)</option>
+                                        <option value="Neda Aminah Rudisman|Class 12">Neda Aminah Rudisman (Class 12)</option>
+                                        <option value="Yoses Vence Siori|Class 12">Yoses Vence Siori (Class 12)</option>
+                                        <option value="Aingel Margaretha Siori|Class 12">Aingel Margaretha Siori (Class 12)</option>
+                                        <option value="Febri Dimara|Class 11">Febri Dimara (Class 11)</option>
+                                        <option value="Herlina Marlince Dimara|Class 11">Herlina Marlince Dimara (Class 11)</option>
+                                        <option value="Leberina Mambrasar|Class 11">Leberina Mambrasar (Class 11)</option>
+                                        <option value="Melvin Salmon Kalami|Class 11">Melvin Salmon Kalami (Class 11)</option>
+                                        <option value="M. Husni Rafi Faisal Tanjung|Class 11">M. Husni Rafi Faisal Tanjung (Class 11)</option>
+                                        <option value="Yeskia Riko Mambrasar|Class 11">Yeskia Riko Mambrasar (Class 11)</option>
+                                        <option value="Yudris Enjel Levina Mundo|Class 11">Yudris Enjel Levina Mundo (Class 11)</option>
+                                        <option value="Aksamina Merry Mambrasar|Class 10">Aksamina Merry Mambrasar (Class 10)</option>
+                                        <option value="Alvaro Felix Esau Dimara|Class 10">Alvaro Felix Esau Dimara (Class 10)</option>
+                                        <option value="Ferosa Laura Making|Class 10">Ferosa Laura Making (Class 10)</option>
+                                        <option value="Jeni Apriance Mamarodi|Class 10">Jeni Apriance Mamarodi (Class 10)</option>
+                                        <option value="Ledrik Otniel Mamarodi|Class 10">Ledrik Otniel Mamarodi (Class 10)</option>
+                                        <option value="Nicodemus Mambrasar|Class 10">Nicodemus Mambrasar (Class 10)</option>
+                                        <option value="Sonia Dimara|Class 10">Sonia Dimara (Class 10)</option>
+                                        <option value="Yulanda Ester Mesly Mambrasar|Class 10">Yulanda Ester Mesly Mambrasar (Class 10)</option>
+                                        <option value="Gerson Wawiyai|Class 10">Gerson Wawiyai (Class 10)</option>
+                                        <option value="Marco Geboy Mayor|Class 10">Marco Geboy Mayor (Class 10)</option>
+                                        <option value="Pascalyta Olivira R. Kambu|Class 10">Pascalyta Olivira R. Kambu (Class 10)</option>
+                                    </select>
+                                </div>
+
+                                <!-- SMP (Kelas 7-9) Dropdown Selector -->
+                                <div>
+                                    <label class="block text-[10px] text-sky-200 font-bold mb-1"><i class="fa-solid fa-graduation-cap mr-1"></i>Siswa SMP (Kelas 7 - 9):</label>
+                                    <select id="select-smp-student" onchange="launchAppFromSelect(this.value)" class="w-full bg-slate-900 text-white border border-sky-500/30 rounded-xl p-1.5 text-[11px] focus:outline-none focus:border-sky-400">
+                                        <option value="" disabled selected>-- Pilih Siswa SMP --</option>
+                                        <option value="Atin Cornelia Bonsapia|Class 9">Atin Cornelia Bonsapia (Class 9)</option>
+                                        <option value="Bram Hendrik Sauyai|Class 9">Bram Hendrik Sauyai (Class 9)</option>
+                                        <option value="Elkanus Ambafen|Class 9">Elkanus Ambafen (Class 9)</option>
+                                        <option value="Fanita Mince Burdam|Class 9">Fanita Mince Burdam (Class 9)</option>
+                                        <option value="Frans Alexs Werinussa|Class 9">Frans Alexs Werinussa (Class 9)</option>
+                                        <option value="Markus Yowel Dimara|Class 9">Markus Yowel Dimara (Class 9)</option>
+                                        <option value="Marsya Melinda Werinussa|Class 9">Marsya Melinda Werinussa (Class 9)</option>
+                                        <option value="Neta Dlofia Mambrasar|Class 9">Neta Dlofia Mambrasar (Class 9)</option>
+                                        <option value="Sarinande Amelia Abaire|Class 9">Sarinande Amelia Abaire (Class 9)</option>
+                                        <option value="Aris Darmawan Dimara|Class 8">Aris Darmawan Dimara (Class 8)</option>
+                                        <option value="Carles Kabes|Class 8">Carles Kabes (Class 8)</option>
+                                        <option value="Diktri Florensya Koernelia Umpain|Class 8">Diktri Florensya Koernelia Umpain (Class 8)</option>
+                                        <option value="Donal Penyel Gaman|Class 8">Donal Penyel Gaman (Class 8)</option>
+                                        <option value="Febi Katrince Sauyai|Class 8">Febi Katrince Sauyai (Class 8)</option>
+                                        <option value="Hengky Mayor|Class 8">Hengky Mayor (Class 8)</option>
+                                        <option value="Lohini Arwakon|Class 8">Lohini Arwakon (Class 8)</option>
+                                        <option value="Mahli Mira Sauyai|Class 8">Mahli Mira Sauyai (Class 8)</option>
+                                        <option value="Mariantina Papuani Waropen|Class 8">Mariantina Papuani Waropen (Class 8)</option>
+                                        <option value="Markus Fan Dyke Hara|Class 8">Markus Fan Dyke Hara (Class 8)</option>
+                                        <option value="Vibrio Dimara|Class 8">Vibrio Dimara (Class 8)</option>
+                                        <option value="Yucha Fenechya Burdam|Class 8">Yucha Fenechya Burdam (Class 8)</option>
+                                        <option value="Audea Tauye Arwakon|Class 7">Audea Tauye Arwakon (Class 7)</option>
+                                        <option value="Cristo Antoni Nataniel Burdam|Class 7">Cristo Antoni Nataniel Burdam (Class 7)</option>
+                                        <option value="David Rezakia Mambrasar|Class 7">David Rezakia Mambrasar (Class 7)</option>
+                                        <option value="Delyla Danarty Wulandari Awom|Class 7">Delyla Danarty Wulandari Awom (Class 7)</option>
+                                        <option value="Elizabeth Petronella Arwakon|Class 7">Elizabeth Petronella Arwakon (Class 7)</option>
+                                        <option value="Febrian Alpius Manuk|Class 7">Febrian Alpius Manuk (Class 7)</option>
+                                        <option value="Hugo Israel Sanadi|Class 7">Hugo Israel Sanadi (Class 7)</option>
+                                        <option value="Kondrat Marfel Mambrasar|Class 7">Kondrat Marfel Mambrasar (Class 7)</option>
+                                        <option value="Louis Candra Amunauw|Class 7">Louis Candra Amunauw (Class 7)</option>
+                                        <option value="Mariyane Mambraku|Class 7">Mariyane Mambraku (Class 7)</option>
+                                        <option value="Mutiara Ayorbaba|Class 7">Mutiara Ayorbaba (Class 7)</option>
+                                        <option value="Naindes Alberto Sauyai|Class 7">Naindes Alberto Sauyai (Class 7)</option>
+                                        <option value="Rode Adelfia Ayello|Class 7">Rode Adelfia Ayello (Class 7)</option>
+                                        <option value="Uziel Eddom Mambraku|Class 7">Uziel Eddom Mambraku (Class 7)</option>
+                                        <option value="Yuyun Masita Rudisman|Class 7">Yuyun Masita Rudisman (Class 7)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Interactive Profile Picture Upload Simulation Area -->
+                                <div class="pt-2 border-t border-white/10">
+                                    <label class="block text-[10px] text-emerald-200 font-bold mb-1">
+                                        <i class="fa-solid fa-camera mr-1 animate-pulse"></i> Unggah Foto Profil Akun:
+                                    </label>
+                                    <div class="flex items-center gap-2">
+                                        <input type="file" id="input-avatar" accept="image/*" onchange="previewAndStoreAvatar(event)" class="hidden">
+                                        <button onclick="document.getElementById('input-avatar').click()" class="bg-emerald-700/60 hover:bg-emerald-800 text-white border border-emerald-500/30 rounded-xl px-2.5 py-1.5 text-[9px] font-bold flex-1 flex items-center justify-center gap-1">
+                                            <i class="fa-solid fa-upload"></i> Pilih & Simpan Foto
+                                        </button>
+                                        <div class="w-7 h-7 rounded-full bg-slate-800 border border-emerald-500/50 flex items-center justify-center overflow-hidden shrink-0 shadow-inner">
+                                            <img id="splash-avatar-preview" class="w-full h-full object-cover hidden" style="image-rendering: -webkit-optimize-contrast; filter: brightness(1.08) contrast(1.08);">
+                                            <i id="splash-avatar-placeholder" class="fa-solid fa-user text-slate-400 text-[10px]"></i>
+                                        </div>
+                                    </div>
+                                    <p class="text-[8px] text-emerald-200/60 mt-1">Unggah foto terlebih dahulu sebelum memilih nama siswa di atas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[10px] text-center text-emerald-100/70">EcoSchoolYCAP_Reward 
+                        • Android SDK Prototype</p>
+                    </div>
+                </div>
+
+                <!-- PHONE APP HEADER (When App is running) -->
+                <div id="app-header" class="hidden h-14 bg-gradient-to-r from-emerald-600 to-emerald-500 text-white px-4 flex items-center justify-between shadow-md shrink-0 z-30">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-full bg-emerald-700 flex items-center justify-center border border-white/20 shadow-inner overflow-hidden">
+                            <!-- Display profile picture dynamic or default icon if none -->
+                            <img id="header-user-avatar" src="" class="w-full h-full object-cover hidden" style="image-rendering: -webkit-optimize-contrast; filter: brightness(1.08) contrast(1.08);" onerror="this.classList.add('hidden'); document.getElementById('header-user-icon').classList.remove('hidden');">
+                            <i id="header-user-icon" class="fa-solid fa-user-graduate text-xs"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] opacity-80 leading-none">Siswa Aktif</p>
+                            <h4 id="header-user-name" class="text-xs font-bold leading-tight">Enjel Gloria Putri Dimara</h4>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <!-- Notification Bell with Dot -->
+                        <button onclick="triggerNotification()" class="relative p-2 rounded-full hover:bg-white/10 transition">
+                            <i class="fa-solid fa-bell"></i>
+                            <span id="notif-dot" class="absolute top-1 right-1 w-2.5 h-2.5 bg-red-500 rounded-full border border-emerald-500"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PHONE APP CONTENT PANELS (Scrollable container with Tigerbox wallpaper and 15% white overlay) -->
+                <div id="app-body" class="hidden flex-1 overflow-y-auto custom-scrollbar relative" style="background-image: linear-gradient(rgba(248, 250, 252, 0.15), rgba(248, 250, 252, 0.15)), url('https://tigerbox.ch/wp-content/uploads/2025/09/Child_Aid_Own_008.jpeg'); background-size: cover; background-position: center;">
+                    
+                    <!-- NOTIFICATION BANNER (Toast Overlay inside phone) -->
+                    <div id="phone-toast" class="hidden absolute top-2 left-3 right-3 bg-blue-900/95 text-white p-3 rounded-xl shadow-lg border border-sky-400/30 z-50 text-xs flex items-start gap-2.5 animate-bounce">
+                        <div class="p-1.5 bg-sky-500/20 rounded-lg text-sky-300">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-sky-200">Tips EcoSchool</p>
+                            <p id="toast-message" class="text-[10px] text-sky-100">Botol plastik membutuhkan waktu 450 tahun untuk terurai. Yuk setor sekarang!</p>
+                        </div>
+                        <button onclick="closeToast()" class="text-white/60 hover:text-white"><i class="fa-solid fa-times"></i></button>
+                    </div>
+
+                    <!-- SCREEN 1: HOME DASHBOARD -->
+                    <div id="panel-home" class="p-4 space-y-4">
+                        <!-- Clock & Greeting Widget -->
+                        <div class="bg-white/90 backdrop-blur-md rounded-2xl p-3.5 shadow-sm border border-emerald-500/10 flex justify-between items-center">
+                            <div>
+                                <h4 class="text-xs font-extrabold text-slate-800">
+                                    <span id="home-greeting">Selamat Pagi</span>, <span id="home-greeting-name" class="text-emerald-600">Enjel</span>!
+                                </h4>
+                                <p id="home-clock-date" class="text-[9px] text-slate-500 font-bold mt-0.5"><i class="fa-solid fa-calendar-days text-emerald-500 mr-1"></i>Selasa, 9 Juni 2026</p>
+                            </div>
+                            <div class="text-right border-l border-slate-200 pl-3">
+                                <p id="home-clock-time" class="text-lg font-black text-emerald-600 tracking-tight leading-none">11:47</p>
+                                <p class="text-[8px] text-slate-400 font-bold uppercase tracking-wider mt-1"><i class="fa-solid fa-clock text-sky-500 mr-0.5 animate-pulse"></i> WIB</p>
+                            </div>
+                        </div>
+
+                        <!-- Points and Progress Card -->
+                        <div class="bg-gradient-to-br from-emerald-600 via-emerald-500 to-sky-600 text-white rounded-3xl p-5 shadow-lg relative overflow-hidden">
+                            <div class="absolute right-0 bottom-0 opacity-10 translate-x-4 translate-y-4">
+                                <i class="fa-solid fa-seedling text-9xl"></i>
+                            </div>
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] uppercase tracking-wider font-semibold opacity-85">Koin Tersedia</p>
+                                    <h2 class="text-3xl font-black mt-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-coins text-yellow-300"></i>
+                                        <span id="home-points">1,250</span>
+                                        <span class="text-xs font-normal text-emerald-100">Poin</span>
+                                    </h2>
+                                </div>
+                                <div class="bg-white/15 px-3 py-1.5 rounded-2xl border border-white/10 text-right">
+                                    <p class="text-[9px] opacity-80 uppercase font-bold">Level Siswa</p>
+                                    <p class="text-xs font-extrabold flex items-center justify-end gap-1">
+                                        <i class="fa-solid fa-crown text-amber-300"></i> Level <span id="home-level">3</span>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Level XP Progress Bar -->
+                            <div class="mt-4 pt-4 border-t border-white/10">
+                                <div class="flex justify-between text-[10px] opacity-90 mb-1">
+                                    <span>Kemajuan Level (XP)</span>
+                                    <span id="xp-text">450 / 1000 XP</span>
+                                </div>
+                                <div class="w-full h-2 bg-emerald-950/40 rounded-full overflow-hidden">
+                                    <div id="xp-bar" class="h-full bg-yellow-300 rounded-full" style="width: 45%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Fast Stats Grid -->
+                            <div class="grid grid-cols-2 gap-2 mt-4 pt-4 border-t border-white/10 text-center">
+                                <div class="bg-white/10 rounded-xl p-2">
+                                    <p class="text-[9px] opacity-80">Total Setor</p>
+                                    <p id="home-total-trash" class="text-sm font-bold mt-0.5">24.5 Kg</p>
+                                </div>
+                                <div class="bg-white/10 rounded-xl p-2">
+                                    <p class="text-[9px] opacity-80">Badge Utama</p>
+                                    <p id="home-main-badge" class="text-xs font-bold mt-0.5 text-yellow-200">Sahabat Lingkungan</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Daily Missions Card -->
+                        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+                            <div class="flex justify-between items-center mb-3">
+                                <h4 class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-bullseye text-emerald-500"></i> Misi Harian Lingkungan
+                                </h4>
+                                <span class="text-[9px] bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-full">+50 Poin Bonus</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between p-2 bg-slate-50 rounded-xl border border-slate-100 text-xs">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fa-regular fa-square-check text-emerald-500 text-base"></i>
+                                        <span class="text-slate-600 line-through">Setor botol plastik jenis PET</span>
+                                    </div>
+                                    <span class="text-[10px] text-emerald-600 font-bold">Selesai</span>
+                                </div>
+                                <div class="flex items-center justify-between p-2 bg-slate-50 rounded-xl border border-slate-100 text-xs">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fa-regular fa-square text-slate-300 text-base" id="mission-cardboard-icon"></i>
+                                        <span class="text-slate-700" id="mission-cardboard-text">Setor Kardus/Kertas > 2 Kg</span>
+                                    </div>
+                                    <span class="text-[10px] text-amber-600 font-semibold" id="mission-cardboard-status">Sisa 1.2kg</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Action Button -->
+                        <button onclick="switchScreen('deposit')" class="w-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold py-3.5 rounded-2xl shadow-lg shadow-emerald-500/10 flex items-center justify-center gap-2 hover:opacity-95 active:scale-95 transition-all text-xs">
+                            <i class="fa-solid fa-recycle text-sm animate-spin"></i>
+                            Mulai Setor Sampah Daur Ulang
+                        </button>
+
+                        <!-- Live Contribution Graph -->
+                        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+                            <h4 class="text-xs font-extrabold text-slate-800 mb-2 flex items-center gap-1.5">
+                                <i class="fa-solid fa-chart-line text-sky-500"></i> Statistik Perkembanganmu
+                            </h4>
+                            <div class="h-32 w-full flex items-center justify-center relative">
+                                <canvas id="chart-user-deposits" class="max-h-full max-w-full"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Recent Achievements Mini-section -->
+                        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-medal text-amber-500"></i> Lencana Terbuka
+                                </h4>
+                                <button onclick="switchScreen('badges')" class="text-[10px] text-sky-600 font-bold hover:underline">Lihat Semua</button>
+                            </div>
+                            <div class="flex gap-2.5 overflow-x-auto py-1">
+                                <div class="flex flex-col items-center bg-emerald-50 p-2 rounded-xl border border-emerald-100 shrink-0 text-center w-16">
+                                    <i class="fa-solid fa-sprout text-emerald-600 text-lg mb-1"></i>
+                                    <span class="text-[8px] font-bold text-slate-700 leading-none">Pemula</span>
+                                </div>
+                                <div class="flex flex-col items-center bg-sky-50 p-2 rounded-xl border border-sky-100 shrink-0 text-center w-16">
+                                    <i class="fa-solid fa-handshake-angle text-sky-600 text-lg mb-1"></i>
+                                    <span class="text-[8px] font-bold text-slate-700 leading-none">Sahabat</span>
+                                </div>
+                                <div class="flex flex-col items-center bg-slate-100 p-2 rounded-xl border-dashed border-2 border-slate-300 shrink-0 text-center w-16 opacity-50">
+                                    <i class="fa-solid fa-shield-halved text-slate-400 text-lg mb-1"></i>
+                                    <span class="text-[8px] font-bold text-slate-400 leading-none">Pahlawan</span>
+                                </div>
+                                <div class="flex flex-col items-center bg-slate-100 p-2 rounded-xl border-dashed border-2 border-slate-300 shrink-0 text-center w-16 opacity-50">
+                                    <i class="fa-solid fa-earth-americas text-slate-400 text-lg mb-1"></i>
+                                    <span class="text-[8px] font-bold text-slate-400 leading-none">Bumi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 2: SETOR SAMPAH (FORM) -->
+                <div id="panel-deposit" class="p-4 space-y-4 hidden">
+                    <div class="flex items-center gap-2 mb-2">
+                        <button onclick="switchScreen('home')" class="p-1.5 hover:bg-slate-200 rounded-full transition"><i class="fa-solid fa-arrow-left text-slate-700 text-xs"></i></button>
+                        <h3 class="text-sm font-bold text-slate-800">Setor Sampah Daur Ulang</h3>
+                    </div>
+
+                    <!-- Calculator/Form container -->
+                    <div class="bg-white rounded-3xl p-4 shadow-sm border border-slate-100 space-y-4">
+                        <!-- Waste Type Select -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1.5">Pilih Jenis Sampah</label>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button onclick="selectWasteType('plastik', 5)" id="btn-waste-plastik" class="waste-type-btn p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 flex flex-col items-center justify-center text-center transition">
+                                    <i class="fa-solid fa-bottle-water text-xl mb-1 text-emerald-600"></i>
+                                    <span class="text-[10px] font-bold">Botol Plastik</span>
+                                    <span class="text-[8px] opacity-80 mt-0.5">+5 Pts / Setor</span>
+                                </button>
+                                <button onclick="selectWasteType('kertas', 5)" id="btn-waste-kertas" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                    <i class="fa-solid fa-newspaper text-xl mb-1 text-sky-600"></i>
+                                    <span class="text-[10px] font-bold">Kertas Bekas</span>
+                                    <span class="text-[8px] opacity-80 mt-0.5">+5 Pts / Setor</span>
+                                </button>
+                                <button onclick="selectWasteType('kaleng', 5)" id="btn-waste-kaleng" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                    <i class="fa-solid fa-prescription-bottle text-xl mb-1 text-amber-600"></i>
+                                    <span class="text-[10px] font-bold">Kaleng Alumunium</span>
+                                    <span class="text-[8px] opacity-80 mt-0.5">+5 Pts / Setor</span>
+                                </button>
+                                <button onclick="selectWasteType('kardus', 5)" id="btn-waste-kardus" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                    <i class="fa-solid fa-box-open text-xl mb-1 text-orange-600"></i>
+                                    <span class="text-[10px] font-bold">Kardus / Karton</span>
+                                    <span class="text-[8px] opacity-80 mt-0.5">+5 Pts / Setor</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Weight Input -->
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Berat Sampah (Kg)</label>
+                            <div class="relative mt-1 rounded-2xl shadow-sm">
+                                <input type="number" step="0.1" min="0.1" max="50" id="input-weight" oninput="calculateRealtimePoints()" value="1.5" class="block w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pl-4 pr-12 text-slate-800 text-sm font-bold focus:border-emerald-500 focus:bg-white focus:outline-none">
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-4">
+                                    <span class="text-xs font-bold text-slate-400">Kg</span>
+                                </div>
+                            </div>
+                            <p class="text-[10px] text-slate-400 mt-1">Gunakan timbangan digital di gerai EcoSchool.</p>
+                        </div>
+
+                        <!-- Live Point Multiplier Math -->
+                        <div class="bg-gradient-to-r from-emerald-50 to-teal-50 p-3.5 rounded-2xl border border-emerald-100 flex items-center justify-between text-xs">
+                            <div class="space-y-0.5">
+                                <p class="text-slate-600 font-medium">Estimasi Penghitungan:</p>
+                                <p class="text-[10px] font-bold text-slate-500"><span id="math-weight">1.5</span> kg (Tarif Flat)</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] text-emerald-800 font-bold">Akan Mendapat</p>
+                                <p class="text-base font-extrabold text-emerald-600 flex items-center gap-1 justify-end">
+                                    <i class="fa-solid fa-coins text-yellow-500"></i>
+                                    <span id="estimated-points">5</span> Poin
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Submit Deposit Button -->
+                        <button onclick="submitDeposit()" class="w-full bg-emerald-600 text-white font-extrabold py-3.5 rounded-2xl shadow-lg shadow-emerald-600/10 hover:bg-emerald-500 active:scale-95 transition text-xs">
+                            Kirim Setoran & Verifikasi Guru
+                        </button>
+                    </div>
+
+                        <!-- Calculator/Form container -->
+                        <div class="bg-white rounded-3xl p-4 shadow-sm border border-slate-100 space-y-4">
+                            <!-- Waste Type Select -->
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1.5">Pilih Jenis Sampah</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button onclick="selectWasteType('plastik', 100)" id="btn-waste-plastik" class="waste-type-btn p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 flex flex-col items-center justify-center text-center transition">
+                                        <i class="fa-solid fa-bottle-water text-xl mb-1 text-emerald-600"></i>
+                                        <span class="text-[10px] font-bold">Botol Plastik</span>
+                                        <span class="text-[8px] opacity-80 mt-0.5">100 Pts / Kg</span>
+                                    </button>
+                                    <button onclick="selectWasteType('kertas', 80)" id="btn-waste-kertas" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                        <i class="fa-solid fa-newspaper text-xl mb-1 text-sky-600"></i>
+                                        <span class="text-[10px] font-bold">Kertas Bekas</span>
+                                        <span class="text-[8px] opacity-80 mt-0.5">80 Pts / Kg</span>
+                                    </button>
+                                    <button onclick="selectWasteType('kaleng', 150)" id="btn-waste-kaleng" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                        <i class="fa-solid fa-prescription-bottle text-xl mb-1 text-amber-600"></i>
+                                        <span class="text-[10px] font-bold">Kaleng Alumunium</span>
+                                        <span class="text-[8px] opacity-80 mt-0.5">150 Pts / Kg</span>
+                                    </button>
+                                    <button onclick="selectWasteType('kardus', 90)" id="btn-waste-kardus" class="waste-type-btn p-3 rounded-2xl border border-slate-200 flex flex-col items-center justify-center text-center transition">
+                                        <i class="fa-solid fa-box-open text-xl mb-1 text-orange-600"></i>
+                                        <span class="text-[10px] font-bold">Kardus / Karton</span>
+                                        <span class="text-[8px] opacity-80 mt-0.5">90 Pts / Kg</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Weight Input -->
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Berat Sampah (Kg)</label>
+                                <div class="relative mt-1 rounded-2xl shadow-sm">
+                                    <input type="number" step="0.1" min="0.1" max="50" id="input-weight" oninput="calculateRealtimePoints()" value="1.5" class="block w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pl-4 pr-12 text-slate-800 text-sm font-bold focus:border-emerald-500 focus:bg-white focus:outline-none">
+                                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-4">
+                                        <span class="text-xs font-bold text-slate-400">Kg</span>
+                                    </div>
+                                </div>
+                                <p class="text-[10px] text-slate-400 mt-1">Gunakan timbangan digital di gerai EcoSchool.</p>
+                            </div>
+
+                            <!-- Live Point Multiplier Math -->
+                            <div class="bg-gradient-to-r from-emerald-50 to-teal-50 p-3.5 rounded-2xl border border-emerald-100 flex items-center justify-between text-xs">
+                                <div class="space-y-0.5">
+                                    <p class="text-slate-600 font-medium">Estimasi Penghitungan:</p>
+                                    <p class="text-[10px] font-bold text-slate-500"><span id="math-weight">1.5</span> kg × <span id="math-rate">100</span> pts</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[10px] text-emerald-800 font-bold">Akan Mendapat</p>
+                                    <p class="text-base font-extrabold text-emerald-600 flex items-center gap-1 justify-end">
+                                        <i class="fa-solid fa-coins text-yellow-500"></i>
+                                        <span id="estimated-points">150</span> Poin
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Submit Deposit Button -->
+                            <button onclick="submitDeposit()" class="w-full bg-emerald-600 text-white font-extrabold py-3.5 rounded-2xl shadow-lg shadow-emerald-600/10 hover:bg-emerald-500 active:scale-95 transition text-xs">
+                                Kirim Setoran & Verifikasi Guru
+                            </button>
+                        </div>
+
+                        <!-- Riwayat Setoran Sederhana -->
+                        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+                            <h4 class="text-xs font-extrabold text-slate-800 mb-2.5 flex items-center gap-1.5">
+                                <i class="fa-solid fa-clock-rotate-left text-slate-500"></i> Riwayat Setoran Terakhir
+                            </h4>
+                            <div id="history-container" class="space-y-2">
+                                <!-- Interactive History List Generated by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 3: POIN & REWARD -->
+                    <div id="panel-rewards" class="p-4 space-y-4 hidden">
+                        <div class="bg-gradient-to-br from-sky-600 to-emerald-600 text-white rounded-2xl p-4 shadow">
+                            <p class="text-[10px] opacity-90 uppercase font-bold tracking-wider">Koin Anda Saat Ini</p>
+                            <h3 class="text-2xl font-black mt-0.5 flex items-center gap-1">
+                                <i class="fa-solid fa-coins text-yellow-300"></i>
+                                <span id="reward-screen-points">1,250</span> Pts
+                            </h3>
+                            <p class="text-[9px] opacity-80 mt-1">Tukarkan poinmu dengan peralatan belajar berkualitas.</p>
+                        </div>
+
+                        <h4 class="text-xs font-extrabold text-slate-800">Katalog Hadiah EcoSchool</h4>
+                        
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Reward Item 1 -->
+                            <div class="bg-white border border-slate-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm">
+                                <div class="text-center relative py-1 bg-slate-50 rounded-xl mb-2">
+                                    <i class="fa-solid fa-pencil text-3xl text-emerald-600 my-2"></i>
+                                </div>
+                                <h5 class="text-[10px] font-bold text-slate-800 leading-tight">Pensil Ramah Lingkungan (Kayu Daur Ulang)</h5>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <span class="text-[10px] font-extrabold text-emerald-600">200 Pts</span>
+                                    <button onclick="redeemReward('Pensil Ramah Lingkungan', 200)" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-extrabold text-[9px] px-2.5 py-1.5 rounded-lg transition">Tukar</button>
+                                </div>
+                            </div>
+                            <!-- Reward Item 2 -->
+                            <div class="bg-white border border-slate-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm">
+                                <div class="text-center relative py-1 bg-slate-50 rounded-xl mb-2">
+                                    <i class="fa-solid fa-book-open text-3xl text-sky-600 my-2"></i>
+                                </div>
+                                <h5 class="text-[10px] font-bold text-slate-800 leading-tight">Buku Tulis Kertas Daur Ulang (A5)</h5>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <span class="text-[10px] font-extrabold text-emerald-600">500 Pts</span>
+                                    <button onclick="redeemReward('Buku Tulis Kertas Daur Ulang', 500)" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-extrabold text-[9px] px-2.5 py-1.5 rounded-lg transition">Tukar</button>
+                                </div>
+                            </div>
+                            <!-- Reward Item 3 -->
+                            <div class="bg-white border border-slate-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm">
+                                <div class="text-center relative py-1 bg-slate-50 rounded-xl mb-2">
+                                    <i class="fa-solid fa-whiskey-glass text-3xl text-amber-600 my-2"></i>
+                                </div>
+                                <h5 class="text-[10px] font-bold text-slate-800 leading-tight">Tumbler Botol Minum EcoSchool</h5>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <span class="text-[10px] font-extrabold text-emerald-600">1,500 Pts</span>
+                                    <button onclick="redeemReward('Tumbler EcoSchool', 1500)" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-extrabold text-[9px] px-2.5 py-1.5 rounded-lg transition">Tukar</button>
+                                </div>
+                            </div>
+                            <!-- Reward Item 4 -->
+                            <div class="bg-white border border-slate-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm">
+                                <div class="text-center relative py-1 bg-slate-50 rounded-xl mb-2">
+                                    <i class="fa-solid fa-graduation-cap text-3xl text-purple-600 my-2"></i>
+                                </div>
+                                <h5 class="text-[10px] font-bold text-slate-800 leading-tight">Sertifikat Piagam Bintang EcoSchool</h5>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <span class="text-[10px] font-extrabold text-emerald-600">800 Pts</span>
+                                    <button onclick="redeemReward('Sertifikat Piagam', 800)" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-extrabold text-[9px] px-2.5 py-1.5 rounded-lg transition">Tukar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 4: BADGES / PENGHARGAAN -->
+                    <div id="panel-badges" class="p-4 space-y-4 hidden">
+                        <div class="text-center py-2">
+                            <i class="fa-solid fa-award text-4xl text-yellow-500 animate-bounce mb-1"></i>
+                            <h3 class="text-sm font-bold text-slate-800">Sistem Lencana Prestasi</h3>
+                            <p class="text-[10px] text-slate-500">Kumpulkan poin & berat sampah untuk klaim lencana spesial.</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <!-- Badge 1: Pemula Hijau -->
+                            <div class="bg-white p-3.5 rounded-2xl border border-emerald-100 flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center border border-emerald-200">
+                                    <i class="fa-solid fa-leaf text-2xl text-emerald-600"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="text-xs font-bold text-slate-800">Pemula Hijau</h5>
+                                        <span class="text-[9px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-bold">Aktif</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">Buka setoran sampah pertama.</p>
+                                </div>
+                            </div>
+
+                            <!-- Badge 2: Sahabat Lingkungan -->
+                            <div id="badge-sahabat-card" class="bg-white p-3.5 rounded-2xl border border-sky-100 flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-sky-50 flex items-center justify-center border border-sky-200">
+                                    <i class="fa-solid fa-handshake-angle text-2xl text-sky-600"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="text-xs font-bold text-slate-800">Sahabat Lingkungan</h5>
+                                        <span id="badge-sahabat-status" class="text-[9px] bg-sky-100 text-sky-800 px-2 py-0.5 rounded-full font-bold">Aktif</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">Mencapai total setoran sampah > 10 Kg.</p>
+                                </div>
+                            </div>
+
+                            <!-- Badge 3: Pahlawan Daur Ulang -->
+                            <div id="badge-pahlawan-card" class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 flex items-center gap-3 opacity-60">
+                                <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center border border-slate-300" id="badge-pahlawan-icon-container">
+                                    <i class="fa-solid fa-shield-halved text-2xl text-slate-400" id="badge-pahlawan-icon"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="text-xs font-bold text-slate-800">Pahlawan Daur Ulang</h5>
+                                        <span id="badge-pahlawan-status" class="text-[9px] bg-slate-200 text-slate-600 px-2 py-0.5 rounded-full font-bold">Terkunci</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">Mencapai total setoran sampah > 25 Kg.</p>
+                                </div>
+                            </div>
+
+                            <!-- Badge 4: Penjaga Bumi -->
+                            <div id="badge-bumi-card" class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 flex items-center gap-3 opacity-60">
+                                <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center border border-slate-300" id="badge-bumi-icon-container">
+                                    <i class="fa-solid fa-earth-americas text-2xl text-slate-400" id="badge-bumi-icon"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="text-xs font-bold text-slate-800">Penjaga Bumi</h5>
+                                        <span id="badge-bumi-status" class="text-[9px] bg-slate-200 text-slate-600 px-2 py-0.5 rounded-full font-bold">Terkunci</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">Mencapai total setoran sampah > 50 Kg.</p>
+                                </div>
+                            </div>
+
+                            <!-- Badge 5: Eco Champion -->
+                            <div id="badge-champion-card" class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 flex items-center gap-3 opacity-60">
+                                <div class="w-12 h-12 rounded-full bg-slate-200 flex items-center justify-center border border-slate-300" id="badge-champion-icon-container">
+                                    <i class="fa-solid fa-crown text-2xl text-slate-400" id="badge-champion-icon"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <h5 class="text-xs font-bold text-slate-800">Eco Champion</h5>
+                                        <span id="badge-champion-status" class="text-[9px] bg-slate-200 text-slate-600 px-2 py-0.5 rounded-full font-bold">Terkunci</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">Mengumpulkan akumulasi 5.000 Poin.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 5: LEADERBOARD -->
+                    <div id="panel-leaderboard" class="p-4 space-y-4 hidden">
+                        <div class="bg-gradient-to-br from-emerald-600 to-sky-600 text-white rounded-2xl p-4 text-center">
+                            <h3 class="text-sm font-bold">Papan Peringkat EcoSchool</h3>
+                            <p class="text-[10px] opacity-90">Siswa & Kelas teraktif mendaur ulang sampah sekolah.</p>
+                            
+                            <!-- Tab Switcher Inside Screen -->
+                            <div class="flex bg-black/15 p-1 rounded-xl mt-3 text-xs">
+                                <button onclick="setLeaderboardTab('siswa')" id="tab-lead-siswa" class="flex-1 bg-white text-emerald-700 py-1.5 rounded-lg font-bold transition">Siswa</button>
+                                <button onclick="setLeaderboardTab('kelas')" id="tab-lead-kelas" class="flex-1 text-white py-1.5 rounded-lg font-semibold transition">Kelas</button>
+                            </div>
+                        </div>
+
+                        <!-- Leaderboard List -->
+                        <div id="leaderboard-list" class="bg-white rounded-2xl p-3 shadow-sm border border-slate-100 space-y-2">
+                            <!-- Dynamic Content Rendered in JS -->
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 6: IMPACT / DAMPAK LINGKUNGAN -->
+                    <div id="panel-impact" class="p-4 space-y-4 hidden">
+                        <div class="bg-gradient-to-br from-sky-500 to-emerald-500 text-white rounded-2xl p-4 shadow text-center">
+                            <i class="fa-solid fa-earth-asia text-3xl animate-pulse mb-1"></i>
+                            <h3 class="text-sm font-bold">Dampak Lingkungan Sekolah</h3>
+                            <p class="text-[10px] opacity-90">Kontribusi nyata seluruh siswa di sekolah sejauh ini.</p>
+                        </div>
+
+                        <!-- Realtime Cumulative Metrics -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Metric 1 -> Hijau muda pastel -->
+                            <div class="bg-green-100 p-3.5 rounded-2xl border border-green-300 shadow-sm text-center">
+                                <i class="fa-solid fa-dumpster-fire text-emerald-600 text-xl mb-1"></i>
+                                <h5 class="text-[9px] text-green-800 font-bold uppercase">Sampah Terkumpul</h5>
+                                <p id="impact-total-trash" class="text-sm font-black text-slate-800 mt-1">456.8 Kg</p>
+                            </div>
+                            <!-- Metric 2 -> Hijau mint pastel -->
+                            <div class="bg-teal-100 p-3.5 rounded-2xl border border-teal-300 shadow-sm text-center">
+                                <i class="fa-solid fa-tree text-green-600 text-xl mb-1"></i>
+                                <h5 class="text-[9px] text-teal-800 font-bold uppercase">Pohon Diselamatkan</h5>
+                                <p id="impact-trees" class="text-sm font-black text-slate-800 mt-1">4.5 Pohon</p>
+                            </div>
+                            <!-- Metric 3 -> Biru muda pastel -->
+                            <div class="bg-sky-100 p-3.5 rounded-2xl border border-sky-300 shadow-sm text-center">
+                                <i class="fa-solid fa-cloud-arrow-down text-sky-600 text-xl mb-1"></i>
+                                <h5 class="text-[9px] text-sky-800 font-bold uppercase">CO₂ Berkurang</h5>
+                                <p id="impact-co2" class="text-sm font-black text-slate-800 mt-1">118.4 Kg</p>
+                            </div>
+                            <!-- Metric 4 -> Biru pastel yang sedikit lebih kuat -->
+                            <div class="bg-blue-200 p-3.5 rounded-2xl border border-blue-400 shadow-sm text-center">
+                                <i class="fa-solid fa-droplet text-blue-600 text-xl mb-1"></i>
+                                <h5 class="text-[9px] text-blue-800 font-bold uppercase">Air Dihemat</h5>
+                                <p id="impact-water" class="text-sm font-black text-slate-800 mt-1">9,136 Liter</p>
+                            </div>
+                        </div>
+
+                        <!-- Fun Fact card -->
+                        <div class="bg-sky-50 rounded-2xl p-4 border border-sky-100 text-xs">
+                            <h5 class="font-bold text-sky-800 flex items-center gap-1.5 mb-1">
+                                <i class="fa-solid fa-circle-question"></i> Tahukah Kamu?
+                            </h5>
+                            <p class="text-sky-700 leading-relaxed text-[11px]">
+                                Setiap 1 ton kertas bekas yang kita daur ulang dapat menyelamatkan sekitar 17 pohon dewasa serta menghemat 26.500 liter air bersih di bumi kita.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PHONE APP BOTTOM NAVIGATION (When App is running) -->
+                <div id="app-navigation" class="hidden h-16 bg-white border-t border-slate-200 flex items-center justify-around px-2 pb-1 shrink-0 z-30">
+                    <button onclick="switchScreen('home')" id="nav-home" class="flex flex-col items-center justify-center text-emerald-600 flex-1 h-full py-1">
+                        <i class="fa-solid fa-house text-base"></i>
+                        <span class="text-[9px] mt-0.5 font-bold">Beranda</span>
+                    </button>
+                    <button onclick="switchScreen('deposit')" id="nav-deposit" class="flex flex-col items-center justify-center text-slate-400 flex-1 h-full py-1">
+                        <i class="fa-solid fa-recycle text-base"></i>
+                        <span class="text-[9px] mt-0.5 font-semibold">Setor</span>
+                    </button>
+                    <button onclick="switchScreen('rewards')" id="nav-rewards" class="flex flex-col items-center justify-center text-slate-400 flex-1 h-full py-1">
+                        <i class="fa-solid fa-gift text-base"></i>
+                        <span class="text-[9px] mt-0.5 font-semibold">Reward</span>
+                    </button>
+                    <button onclick="switchScreen('leaderboard')" id="nav-leaderboard" class="flex flex-col items-center justify-center text-slate-400 flex-1 h-full py-1">
+                        <i class="fa-solid fa-trophy text-base"></i>
+                        <span class="text-[9px] mt-0.5 font-semibold">Peringkat</span>
+                    </button>
+                    <button onclick="switchScreen('impact')" id="nav-impact" class="flex flex-col items-center justify-center text-slate-400 flex-1 h-full py-1">
+                        <i class="fa-solid fa-earth-asia text-base"></i>
+                        <span class="text-[9px] mt-0.5 font-semibold">Dampak</span>
+                    </button>
+                </div>
+
+                <!-- Android Bottom Soft-Keys Navigation -->
+                <div class="h-6 bg-slate-900 flex justify-around items-center px-12 z-40 shrink-0">
+                    <button onclick="switchScreen('home')" class="w-3.5 h-3.5 border-2 border-slate-500 rounded-sm transform rotate-45 hover:border-white transition"></button>
+                    <div onclick="resetToSplash()" class="w-4 h-4 border-2 border-slate-500 rounded-full hover:border-white transition cursor-pointer"></div>
+                    <button onclick="goBack()" class="w-3 h-4 flex items-center justify-center text-slate-500 hover:text-white transition">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE: BLUEPRINTS & TECHNICAL DOCUMENTATION (HIDDEN FOR FULL SCREEN EMULATOR) -->
+    <div class="hidden">
+        <div class="max-w-4xl mx-auto space-y-8">
+            
+            <!-- Header Doc -->
+            <div>
+                <span class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">
+                    Dokumen Arsitektur & Spesifikasi Teknis
+                </span>
+                <h1 class="text-3xl font-black mt-2 text-white">Panduan Pengembangan EcoSchool Reward</h1>
+                <p class="text-slate-400 text-sm mt-1">Sistem Pengelolaan Sampah Sekolah Berbasis Poin dan Prestasi Siswa</p>
+            </div>
+
+            <hr class="border-slate-800">
+
+            <!-- Section 1: Konsep & Alur Kerja -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-emerald-400 flex items-center gap-2">
+                    <i class="fa-solid fa-diagram-project"></i> 1. Alur Penggunaan Aplikasi (User Flow)
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-slate-800/50 p-4 rounded-2xl border border-slate-700/60">
+                        <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold mb-3">1</div>
+                        <h4 class="text-sm font-bold text-slate-100">Registrasi & Foto Profil</h4>
+                        <p class="text-xs text-slate-400 mt-1">Siswa mendaftarkan akun menggunakan NIS dan mengunggah foto profil yang akan disimpan ke cloud storage serta dihubungkan ke data user.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-4 rounded-2xl border border-slate-700/60">
+                        <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold mb-3">2</div>
+                        <h4 class="text-sm font-bold text-slate-100">Penyetoran Sampah</h4>
+                        <p class="text-xs text-slate-400 mt-1">Siswa menyetorkan sampah yang telah dipisahkan ke bank sampah sekolah. Petugas menimbang berat sampah di aplikasi.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-4 rounded-2xl border border-slate-700/60">
+                        <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold mb-3">3</div>
+                        <h4 class="text-sm font-bold text-slate-100">Akumulasi & Reward</h4>
+                        <p class="text-xs text-slate-400 mt-1">Poin bertambah secara otomatis. Siswa mendapatkan badge baru, meningkatkan level, dan menukarkan poin dengan alat tulis sekolah.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Skema Database -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-emerald-400 flex items-center gap-2">
+                    <i class="fa-solid fa-database"></i> 2. Skema Database Relasional (SQL/NoSQL)
+                </h3>
+                <p class="text-xs text-slate-400">Rancangan struktur database dasar yang optimal untuk menyimpan data siswa (termasuk penyimpanan foto profil), setoran sampah, lencana, dan riwayat klaim hadiah.</p>
+                
+                <div class="space-y-3">
+                    <!-- Table 1: Users -->
+                    <div class="bg-slate-800/30 rounded-2xl p-4 border border-slate-700/50">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="text-xs font-bold text-slate-200">Tabel: <code class="text-emerald-300">users</code></h4>
+                            <span class="text-[10px] bg-slate-700 text-slate-300 px-2 py-0.5 rounded">Primary Key: id</span>
+                        </div>
+                        <div class="overflow-x-auto text-[11px] text-slate-300 font-mono">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-700 text-slate-400">
+                                        <th class="py-1">Atribut</th>
+                                        <th class="py-1">Tipe Data</th>
+                                        <th class="py-1">Keterangan</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">id</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(50)</td>
+                                        <td class="py-1.5">UUID unik untuk pengguna</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">nis</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(20)</td>
+                                        <td class="py-1.5">Nomor Induk Siswa (Unique Key)</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">nama</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(100)</td>
+                                        <td class="py-1.5">Nama lengkap siswa</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">kelas</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(10)</td>
+                                        <td class="py-1.5">ID Kelas (cth: "9-A", "6-C")</td>
+                                    </tr>
+                                    <!-- Added profile picture attribute to match recommendation -->
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">foto_profil</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(255)</td>
+                                        <td class="py-1.5">URL / Path Cloud Storage gambar profil siswa</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">koin</td>
+                                        <td class="py-1.5 text-sky-400">INT</td>
+                                        <td class="py-1.5">Koin saat ini yang bisa ditukarkan</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">total_berat_sampah</td>
+                                        <td class="py-1.5 text-sky-400">FLOAT</td>
+                                        <td class="py-1.5">Akumulasi berat sampah disetor (Kg)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-1.5 text-emerald-400 font-semibold">level_xp</td>
+                                        <td class="py-1.5 text-sky-400">INT</td>
+                                        <td class="py-1.5">Nilai Pengalaman saat ini</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Table 2: Transactions -->
+                    <div class="bg-slate-800/30 rounded-2xl p-4 border border-slate-700/50">
+                        <div class="flex justify-between items-center mb-2">
+                            <h4 class="text-xs font-bold text-slate-200">Tabel: <code class="text-emerald-300">deposits</code> (Setoran)</h4>
+                            <span class="text-[10px] bg-slate-700 text-slate-300 px-2 py-0.5 rounded">Foreign Key: user_id</span>
+                        </div>
+                        <div class="overflow-x-auto text-[11px] text-slate-300 font-mono">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-700 text-slate-400">
+                                        <th class="py-1">Atribut</th>
+                                        <th class="py-1">Tipe Data</th>
+                                        <th class="py-1">Keterangan</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">id</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(50)</td>
+                                        <td class="py-1.5">UUID transaksi unik</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">user_id</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(50)</td>
+                                        <td class="py-1.5">ID Siswa yang menyetorkan sampah</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">jenis_sampah</td>
+                                        <td class="py-1.5 text-sky-400">VARCHAR(20)</td>
+                                        <td class="py-1.5">plastik, kertas, kaleng, kardus</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">berat</td>
+                                        <td class="py-1.5 text-sky-400">FLOAT</td>
+                                        <td class="py-1.5">Berat sampah disetor dalam Kilogram</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-800">
+                                        <td class="py-1.5 text-emerald-400 font-semibold">poin_didapat</td>
+                                        <td class="py-1.5 text-sky-400">INT</td>
+                                        <td class="py-1.5">Hasil kalkulasi otomatis poin</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-1.5 text-emerald-400 font-semibold">tanggal</td>
+                                        <td class="py-1.5 text-sky-400">TIMESTAMP</td>
+                                        <td class="py-1.5">Waktu verifikasi transaksi</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Kode & Integrasi Flutter -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-emerald-400 flex items-center gap-2">
+                    <i class="fa-solid fa-code"></i> 3. Blueprint Pengembangan Aplikasi (Flutter & Dart)
+                </h3>
+                <p class="text-xs text-slate-400">Gunakan model penstrukturan kelas Dart berikut sebagai acuan utama ketika mengonversi desain mockup ini ke dalam aplikasi Flutter ril.</p>
+                
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800 text-xs font-mono space-y-2">
+                    <p class="text-slate-500">// Model Data Penyetoran Sampah (deposit_model.dart)</p>
+                    <p class="text-sky-300">class <span class="text-yellow-200">DepositModel</span> {</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">String</span> id;</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">String</span> userId;</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">String</span> jenisSampah;</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">double</span> berat;</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">int</span> poinDidapat;</p>
+                    <p class="pl-4 text-emerald-400">final <span class="text-purple-400">DateTime</span> tanggal;</p>
+                    <br>
+                    <p class="pl-4 text-emerald-400"><span class="text-yellow-200">DepositModel</span>({</p>
+                    <p class="pl-8 text-slate-300">required this.id,</p>
+                    <p class="pl-8 text-slate-300">required this.userId,</p>
+                    <p class="pl-8 text-slate-300">required this.jenisSampah,</p>
+                    <p class="pl-8 text-slate-300">required this.berat,</p>
+                    <p class="pl-8 text-slate-300">required this.poinDidapat,</p>
+                    <p class="pl-8 text-slate-300">required this.tanggal,</p>
+                    <p class="pl-4 text-emerald-400">});</p>
+                    <br>
+                    <p class="pl-4 text-slate-500">// Konversi JSON dari Database Backend (Firestore/MySQL)</p>
+                    <p class="pl-4 text-sky-300">factory <span class="text-yellow-200">DepositModel</span>.fromJson(<span class="text-purple-400">Map</span>&lt;<span class="text-purple-400">String</span>, dynamic&gt; json) {</p>
+                    <p class="pl-8 text-emerald-400">return <span class="text-yellow-200">DepositModel</span>(</p>
+                    <p class="pl-12 text-slate-300">id: json['id'],</p>
+                    <p class="pl-12 text-slate-300">userId: json['user_id'],</p>
+                    <p class="pl-12 text-slate-300">jenisSampah: json['jenis_sampah'],</p>
+                    <p class="pl-12 text-slate-300">berat: json['berat'].toDouble(),</p>
+                    <p class="pl-12 text-slate-300">poinDidapat: json['poin_didapat'],</p>
+                    <p class="pl-12 text-slate-300">tanggal: <span class="text-purple-400">DateTime</span>.parse(json['tanggal']),</p>
+                    <p class="pl-8 text-emerald-400">);</p>
+                    <p class="pl-4 text-sky-300">}</p>
+                    <p class="text-sky-300">}</p>
+                </div>
+            </div>
+
+            <!-- Section 4: Fitur Rinci & Rekomendasi Arsitektur -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-emerald-400 flex items-center gap-2">
+                    <i class="fa-solid fa-gears"></i> 4. Penjelasan Fitur Rinci untuk Pengembangan Nyata
+                </h3>
+                <div class="space-y-3">
+                    <div class="bg-slate-800/30 p-4 rounded-2xl border border-slate-700/50">
+                        <h4 class="text-sm font-bold text-slate-100 flex items-center gap-1.5"><i class="fa-solid fa-camera text-emerald-400"></i> Penyimpanan Gambar Profil & Cloud Storage</h4>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                            Saat pendaftaran atau pengaturan akun, berkas gambar yang dipilih oleh siswa diunggah langsung ke penyimpanan awan seperti <strong>Firebase Storage</strong> atau <strong>AWS S3</strong> menggunakan paket Flutter <code>firebase_storage</code>. Setelah berhasil diunggah, URL unduhan publik dari berkas tersebut disimpan di dalam dokumen pengguna (Firestore / Tabel MySQL) pada kolom <code>foto_profil</code>. Ketika aplikasi dimuat ulang, URL inilah yang dibaca untuk merender gambar profil siswa aktif.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-800/30 p-4 rounded-2xl border border-slate-700/50">
+                        <h4 class="text-sm font-bold text-slate-100 flex items-center gap-1.5"><i class="fa-solid fa-calculator text-emerald-400"></i> Sistem Penghitungan Poin & Dampak</h4>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                            Penghitungan poin dilakukan di sisi server (Cloud Functions) untuk menghindari manipulasi data di sisi client. Konversi berat sampah ke nilai emisi karbon menggunakan koefisien resmi IPCC (Intergovernmental Panel on Climate Change). Setiap 1 Kg sampah daur ulang diestimasikan mengurangi 0.25 Kg CO2.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-800/30 p-4 rounded-2xl border border-slate-700/50">
+                        <h4 class="text-sm font-bold text-slate-100 flex items-center gap-1.5"><i class="fa-solid fa-gamepad text-sky-400"></i> Gamifikasi Level & Lencana</h4>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                            Setiap siswa memiliki metrik XP (Experience Points). XP diperoleh dari: 10 XP per kg sampah disetor + 50 XP bonus dari penyelesaian misi harian. Ketika XP mencapai kelipatan 1000, level siswa naik dan membuka piagam digital yang dapat dicetak langsung melalui dashboard sekolah oleh guru.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Section of Doc -->
+            <div class="bg-emerald-950/20 border border-emerald-900/40 p-5 rounded-3xl flex items-center gap-4">
+                <div class="text-emerald-400 text-3xl shrink-0"><i class="fa-solid fa-circle-check"></i></div>
+                <div>
+                    <h5 class="text-xs font-bold text-emerald-300">Prototipe ini Siap Diuji Coba</h5>
+                    <p class="text-[11px] text-emerald-100/70 mt-0.5 leading-relaxed">Gunakan emulator telepon di sebelah kiri untuk melihat interaksi UI yang responsif. Anda dapat mengubah data input berat sampah, menukarkan hadiah, dan melihat pergerakan visualisasi bagan kontribusi secara instan.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+    // Mock Database & State Management
+    let state = {
+        user: {
+            name: "Enjel Gloria Putri Dimara",
+            kelas: "Class 12",
+            points: 0,
+            totalTrash: 0.0,
+            level: 1,
+            xp: 0,
+            xpNext: 1000,
+            badges: ["Pemula Hijau"],
+            photoUrl: "" // Holds the data URL of uploaded profile picture
+        },
+        currentWasteType: "plastik",
+        currentMultiplier: 5,
+        currentLeaderboardTab: "siswa",
+        history: [
+            { id: 101, jenis: "Botol Plastik", berat: 2.5, poin: 5, tanggal: "Kemarin, 14:30" },
+            { id: 102, jenis: "Kertas Bekas", berat: 5.0, poin: 5, tanggal: "3 hari lalu" },
+            { id: 103, jenis: "Kaleng Alumunium", berat: 1.2, poin: 5, tanggal: "5 hari lalu" }
+        ],
+        leaderboardStudents: [
+            { rank: 1, name: "Enjel Gloria Putri Dimara", kelas: "Class 12", poin: 0, change: "none" },
+            { rank: 2, name: "Inggrid Sintike Kaloli", kelas: "Class 12", poin: 241, change: "none" },
+            { rank: 3, name: "Nataniel Simon Dimara", kelas: "Class 12", poin: 235, change: "none" },
+            { rank: 4, name: "Neda Aminah Rudisman", kelas: "Class 12", poin: 220, change: "none" },
+            { rank: 5, name: "Yoses Vence Siori", kelas: "Class 12", poin: 215, change: "none" },
+            { rank: 6, name: "Febri Dimara", kelas: "Class 11", poin: 210, change: "none" },
+            { rank: 7, name: "Herlina Marlince Dimara", kelas: "Class 11", poin: 205, change: "none" },
+            { rank: 8, name: "Leberina Mambrasar", kelas: "Class 11", poin: 200, change: "none" },
+            { rank: 9, name: "Melvin Salmon Kalami", kelas: "Class 11", poin: 195, change: "none" },
+            { rank: 10, name: "M. Husni Rafi Faisal Tanjung", kelas: "Class 11", poin: 190, change: "none" },
+            { rank: 11, name: "Yeskia Riko Mambrasar", kelas: "Class 11", poin: 185, change: "none" },
+            { rank: 12, name: "Yudris Enjel Levina Mundo", kelas: "Class 11", poin: 180, change: "none" },
+            { rank: 13, name: "Aksamina Merry Mambrasar", kelas: "Class 10", poin: 175, change: "none" },
+            { rank: 14, name: "Alvaro Felix Esau Dimara", kelas: "Class 10", poin: 170, change: "none" },
+            { rank: 15, name: "Ferosa Laura Making", kelas: "Class 10", poin: 165, change: "none" },
+            { rank: 16, name: "Jeni Apriance Mamarodi", kelas: "Class 10", poin: 160, change: "none" },
+            { rank: 17, name: "Ledrik Otniel Mamarodi", kelas: "Class 10", poin: 155, change: "none" },
+            { rank: 18, name: "Nicodemus Mambrasar", kelas: "Class 10", poin: 150, change: "none" },
+            { rank: 19, name: "Sonia Dimara", kelas: "Class 10", poin: 145, change: "none" },
+            { rank: 20, name: "Yulanda Ester Mesly Mambrasar", kelas: "Class 10", poin: 140, change: "none" },
+            { rank: 21, name: "Atin Cornelia Bonsapia", kelas: "Class 9", poin: 135, change: "none" },
+            { rank: 22, name: "Bram Hendrik Sauyai", kelas: "Class 9", poin: 130, change: "none" },
+            { rank: 23, name: "Elkanus Ambafen", kelas: "Class 9", poin: 125, change: "none" },
+            { rank: 24, name: "Fanita Mince Burdam", kelas: "Class 9", poin: 120, change: "none" },
+            { rank: 25, name: "Frans Alexs Werinussa", kelas: "Class 9", poin: 115, change: "none" },
+            { rank: 26, name: "Markus Yowel Dimara", kelas: "Class 9", poin: 110, change: "none" },
+            { rank: 27, name: "Marsya Melinda Werinussa", kelas: "Class 9", poin: 105, change: "none" },
+            { rank: 28, name: "Neta Dlofia Mambrasar", kelas: "Class 9", poin: 100, change: "none" },
+            { rank: 29, name: "Sarinande Amelia Abaire", kelas: "Class 9", poin: 95, change: "none" },
+            { rank: 30, name: "Aris Darmawan Dimara", kelas: "Class 8", poin: 92, change: "none" },
+            { rank: 31, name: "Carles Kabes", kelas: "Class 8", poin: 89, change: "none" },
+            { rank: 32, name: "Diktri Florensya Koernelia Umpain", kelas: "Class 8", poin: 86, change: "none" },
+            { rank: 33, name: "Donal Penyel Gaman", kelas: "Class 8", poin: 83, change: "none" },
+            { rank: 34, name: "Febi Katrince Sauyai", kelas: "Class 8", poin: 80, change: "none" },
+            { rank: 35, name: "Hengky Mayor", kelas: "Class 8", poin: 77, change: "none" },
+            { rank: 36, name: "Lohini Arwakon", kelas: "Class 8", poin: 74, change: "none" },
+            { rank: 37, name: "Mahli Mira Sauyai", kelas: "Class 8", poin: 71, change: "none" },
+            { rank: 38, name: "Mariantina Papuani Waropen", kelas: "Class 8", poin: 68, change: "none" },
+            { rank: 39, name: "Markus Fan Dyke Hara", kelas: "Class 8", poin: 65, change: "none" },
+            { rank: 40, name: "Vibrio Dimara", kelas: "Class 8", poin: 62, change: "none" },
+            { rank: 41, name: "Yucha Fenechya Burdam", kelas: "Class 8", poin: 59, change: "none" },
+            { rank: 42, name: "Aingel Margaretha Siori", kelas: "Class 12", poin: 56, change: "none" },
+            { rank: 43, name: "Audea Tauye Arwakon", kelas: "Class 7", poin: 53, change: "none" },
+            { rank: 44, name: "Cristo Antoni Nataniel Burdam", kelas: "Class 7", poin: 50, change: "none" },
+            { rank: 45, name: "David Rezakia Mambrasar", kelas: "Class 7", poin: 47, change: "none" },
+            { rank: 46, name: "Delyla Danarty Wulandari Awom", kelas: "Class 7", poin: 44, change: "none" },
+            { rank: 47, name: "Elizabeth Petronella Arwakon", kelas: "Class 7", poin: 41, change: "none" },
+            { rank: 48, name: "Febrian Alpius Manuk", kelas: "Class 7", poin: 38, change: "none" },
+            { rank: 49, name: "Hugo Israel Sanadi", kelas: "Class 7", poin: 35, change: "none" },
+            { rank: 50, name: "Kondrat Marfel Mambrasar", kelas: "Class 7", poin: 32, change: "none" },
+            { rank: 51, name: "Louis Candra Amunauw", kelas: "Class 7", poin: 29, change: "none" },
+            { rank: 52, name: "Mariyane Mambraku", kelas: "Class 7", poin: 26, change: "none" },
+            { rank: 53, name: "Mutiara Ayorbaba", kelas: "Class 7", poin: 23, change: "none" },
+            { rank: 54, name: "Naindes Alberto Sauyai", kelas: "Class 7", poin: 20, change: "none" },
+            { rank: 55, name: "Rode Adelfia Ayello", kelas: "Class 7", poin: 17, change: "none" },
+            { rank: 56, name: "Uziel Eddom Mambraku", kelas: "Class 7", poin: 14, change: "none" },
+            { rank: 57, name: "Yuyun Masita Rudisman", kelas: "Class 7", poin: 11, change: "none" },
+            { rank: 58, name: "Gerson Wawiyai", kelas: "Class 10", poin: 8, change: "none" },
+            { rank: 59, name: "Marco Geboy Mayor", kelas: "Class 10", poin: 5, change: "none" },
+            { rank: 60, name: "Pascalyta Olivira R. Kambu", kelas: "Class 10", poin: 3, change: "none" }
+        ],
+        leaderboardClasses: [
+            { rank: 1, class: "12", poin: 1161, weight: "116.1 Kg" },
+            { rank: 2, class: "11", poin: 1355, weight: "135.5 Kg" },
+            { rank: 3, class: "10", poin: 1101, weight: "110.1 Kg" },
+            { rank: 4, class: "9", poin: 1035, weight: "103.5 Kg" },
+            { rank: 5, class: "8", poin: 821, weight: "82.1 Kg" },
+            { rank: 6, class: "7", poin: 504, weight: "50.4 Kg" }
+        ],
+        globalImpact: {
+            totalTrash: 597.5,
+            trees: 6.2,
+            co2: 149.3,
+            water: 11950
+        }
+    };
+
+    let chartInstance = null;
+    let tempAvatarDataUrl = ""; // Temporarily hold uploaded photo base64
+
+    // Initialization on page load
+    window.onload = function() {
+        updateClock();
+        setInterval(updateClock, 1000); // Updated to 1 second interval for snappy real-time clock responsiveness
+        
+        // Render initial dynamic states
+        renderAllStateData();
+        initChart();
+    };
+
+    function updateClock() {
+        const now = new Date();
+        let hours = now.getHours().toString().padStart(2, '0');
+        let minutes = now.getMinutes().toString().padStart(2, '0');
+        
+        // Android Status Bar Clock
+        const phoneTimeEl = document.getElementById('phone-time');
+        if (phoneTimeEl) phoneTimeEl.innerText = `${hours}:${minutes}`;
+
+        // Home Screen Clock Widget
+        const homeClockTimeEl = document.getElementById('home-clock-time');
+        if (homeClockTimeEl) homeClockTimeEl.innerText = `${hours}:${minutes}`;
+
+        // Home Screen Date Widget
+        const homeClockDateEl = document.getElementById('home-clock-date');
+        if (homeClockDateEl) {
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            homeClockDateEl.innerHTML = `<i class="fa-solid fa-calendar-days text-emerald-500 mr-1"></i>${now.toLocaleDateString('id-ID', options)}`;
+        }
+
+        // Dynamic Home Greeting based on hours
+        const homeGreetingEl = document.getElementById('home-greeting');
+        if (homeGreetingEl) {
+            const hour = now.getHours();
+            let greeting = "Selamat Malam";
+            if (hour >= 5 && hour < 11) greeting = "Selamat Pagi";
+            else if (hour >= 11 && hour < 15) greeting = "Selamat Siang";
+            else if (hour >= 15 && hour < 19) greeting = "Selamat Sore";
+            homeGreetingEl.innerText = greeting;
+        }
+    }
+
+    // Handle profile photo upload and convert to base64
+    function previewAndStoreAvatar(event) {
+        const file = event.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                tempAvatarDataUrl = e.target.result;
+                const previewImg = document.getElementById('splash-avatar-preview');
+                const placeholderIcon = document.getElementById('splash-avatar-placeholder');
+                
+                previewImg.src = tempAvatarDataUrl;
+                previewImg.classList.remove('hidden');
+                placeholderIcon.classList.add('hidden');
+            }
+            reader.readAsDataURL(file);
+        }
+    }
+
+    // Launch Application with selected simulated user
+    function launchApp(name, kelas) {
+        state.user.name = name;
+        state.user.kelas = kelas;
+        
+        // Save the uploaded profile picture to current user state
+        state.user.photoUrl = tempAvatarDataUrl;
+        
+        // All logins start from 0 points as commanded
+        state.user.points = 0;
+        state.user.totalTrash = 0.0;
+        state.user.level = 1;
+        state.user.xp = 0;
+        state.user.badges = ["Pemula Hijau"];
+
+        // Set selected student's points in the leaderboard to 0 as well to ensure perfect sync
+        state.leaderboardStudents.forEach(student => {
+            if (student.name === name) {
+                student.poin = 0;
+            }
+        });
+        state.leaderboardStudents.sort((a, b) => b.poin - a.poin);
+        // Recalculate rank
+        state.leaderboardStudents.forEach((student, index) => {
+            student.rank = index + 1;
+        });
+
+        document.getElementById('screen-splash').classList.add('translate-y-[-100%]');
+        setTimeout(() => {
+            document.getElementById('screen-splash').classList.add('hidden');
+            document.getElementById('app-header').classList.remove('hidden');
+            document.getElementById('app-body').classList.remove('hidden');
+            document.getElementById('app-navigation').classList.remove('hidden');
+            
+            // Re-render UI based on selected profile
+            renderAllStateData();
+            updateBadgeUI();
+            
+            // Trigger customized welcome toast
+            showToast(`Selamat datang kembali, ${state.user.name}! Jangan lupa pilah sampahmu hari ini.`);
+        }, 500);
+    }
+
+    // Helper to launch app using selected list value
+    function launchAppFromSelect(value) {
+        if (!value) return;
+        const parts = value.split('|');
+        const name = parts[0];
+        const kelas = parts[1];
+        
+        launchApp(name, kelas);
+        
+        // Reset selections to default
+        document.getElementById('select-smk-student').value = "";
+        document.getElementById('select-smp-student').value = "";
+    }
+
+    function resetToSplash() {
+        document.getElementById('screen-splash').classList.remove('hidden');
+        setTimeout(() => {
+            document.getElementById('screen-splash').classList.remove('translate-y-[-100%]');
+            document.getElementById('app-header').classList.add('hidden');
+            document.getElementById('app-body').classList.add('hidden');
+            document.getElementById('app-navigation').classList.add('hidden');
+        }, 50);
+    }
+
+    // Navigation Switcher within phone panels
+    function switchScreen(panelId) {
+        // Hide all screens
+        document.getElementById('panel-home').classList.add('hidden');
+        document.getElementById('panel-deposit').classList.add('hidden');
+        document.getElementById('panel-rewards').classList.add('hidden');
+        document.getElementById('panel-badges').classList.add('hidden');
+        document.getElementById('panel-leaderboard').classList.add('hidden');
+        document.getElementById('panel-impact').classList.add('hidden');
+
+        // Reset all navigation states classes
+        const navs = ['home', 'deposit', 'rewards', 'leaderboard', 'impact'];
+        navs.forEach(nav => {
+            const el = document.getElementById(`nav-${nav}`);
+            if (el) {
+                el.classList.remove('text-emerald-600', 'font-bold');
+                el.classList.add('text-slate-400', 'font-semibold');
+            }
+        });
+
+        // Show targets
+        document.getElementById(`panel-${panelId}`).classList.remove('hidden');
+        const activeNav = document.getElementById(`nav-${panelId}`);
+        if (activeNav) {
+            activeNav.classList.remove('text-slate-400', 'font-semibold');
+            activeNav.classList.add('text-emerald-600', 'font-bold');
+        }
+
+        // Lazy actions on tabs
+        if (panelId === 'home') {
+            setTimeout(initChart, 50); // safety delay for canvas rendering
+        } else if (panelId === 'leaderboard') {
+            renderLeaderboard();
+        }
+    }
+
+    function goBack() {
+        switchScreen('home');
+    }
+
+    // Sync UI with Javascript local state
+    function renderAllStateData() {
+        document.getElementById('header-user-name').innerText = state.user.name;
+        
+        // Update greeting name in home clock widget (first name for compactness)
+        const homeGreetingName = document.getElementById('home-greeting-name');
+        if (homeGreetingName) {
+            const firstName = state.user.name.split(' ')[0];
+            homeGreetingName.innerText = firstName;
+        }
+        
+        // Display avatar or fallback to icon based on account login simulation
+        const headerAvatar = document.getElementById('header-user-avatar');
+        const headerIcon = document.getElementById('header-user-icon');
+        if (state.user.photoUrl) {
+            headerAvatar.src = state.user.photoUrl;
+            headerAvatar.classList.remove('hidden');
+            headerIcon.classList.add('hidden');
+        } else {
+            headerAvatar.classList.add('hidden');
+            headerIcon.classList.remove('hidden');
+        }
+
+        document.getElementById('home-points').innerText = Number(state.user.points).toLocaleString();
+        document.getElementById('reward-screen-points').innerText = Number(state.user.points).toLocaleString();
+        document.getElementById('home-total-trash').innerText = `${state.user.totalTrash.toFixed(1)} Kg`;
+        document.getElementById('home-level').innerText = state.user.level;
+        document.getElementById('xp-text').innerText = `${state.user.xp} / ${state.user.xpNext} XP`;
+        document.getElementById('xp-bar').style.width = `${(state.user.xp / state.user.xpNext) * 100}%`;
+        
+        // Main badge resolver
+        if (state.user.badges.length > 0) {
+            document.getElementById('home-main-badge').innerText = state.user.badges[state.user.badges.length - 1];
+        }
+
+        // Render cumulative school metrics
+        document.getElementById('impact-total-trash').innerText = `${state.globalImpact.totalTrash.toFixed(1)} Kg`;
+        document.getElementById('impact-trees').innerText = `${state.globalImpact.trees.toFixed(1)} Pohon`;
+        document.getElementById('impact-co2').innerText = `${state.globalImpact.co2.toFixed(1)} Kg`;
+        document.getElementById('impact-water').innerText = `${Number(state.globalImpact.water).toLocaleString()} L`;
+
+        renderHistory();
+        renderLeaderboard();
+        updateBadgeUI();
+    }
+
+    // FORM: Waste Selector Logic
+    function selectWasteType(type, multiplier) {
+        state.currentWasteType = type;
+        state.currentMultiplier = 5; // Flat reward as commanded
+
+        // Reset classes
+        const buttons = document.querySelectorAll('.waste-type-btn');
+        buttons.forEach(btn => {
+            btn.classList.remove('border-emerald-500', 'bg-emerald-50', 'text-emerald-800');
+            btn.classList.add('border-slate-200');
+        });
+
+        // Add class to active button
+        const activeBtn = document.getElementById(`btn-waste-${type}`);
+        activeBtn.classList.remove('border-slate-200');
+        activeBtn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-800');
+
+        calculateRealtimePoints();
+    }
+
+    function calculateRealtimePoints() {
+        const weight = parseFloat(document.getElementById('input-weight').value) || 0;
+        
+        document.getElementById('math-weight').innerText = weight.toFixed(1);
+        document.getElementById('estimated-points').innerText = 5; // Flat +5 points
+    }
+
+    // SUBMIT: Waste Deposit Simulation
+    function submitDeposit() {
+        const weightInput = document.getElementById('input-weight');
+        const weight = parseFloat(weightInput.value);
+
+        if (!weight || weight <= 0) {
+            showToast("Harap masukkan berat sampah yang valid (> 0 kg)!");
+            return;
+        }
+
+        const pointsEarned = 5; // Fixed flat 5 points reward
+        
+        // 1. Update User State
+        state.user.points += pointsEarned;
+        state.user.totalTrash += weight;
+        
+        // XP calculation: 10 XP per kg disetor + 15 XP Flat reward
+        const xpEarned = Math.round(weight * 10) + 15;
+        state.user.xp += xpEarned;
+
+        // Check level-up
+        if (state.user.xp >= state.user.xpNext) {
+            state.user.level += 1;
+            state.user.xp = state.user.xp - state.user.xpNext;
+            showToast(`🎉 HEBAT! Levelmu naik ke Level ${state.user.level}! Dapatkan hadiah baru.`);
+        }
+
+        // Check mission update
+        if (state.currentWasteType === 'kardus' || state.currentWasteType === 'kertas') {
+            document.getElementById('mission-cardboard-icon').className = "fa-regular fa-square-check text-emerald-500 text-base";
+            document.getElementById('mission-cardboard-text').className = "text-slate-600 line-through";
+            document.getElementById('mission-cardboard-status').innerText = "Selesai";
+            document.getElementById('mission-cardboard-status').className = "text-[10px] text-emerald-600 font-bold";
+        }
+
+        // 2. Add to transaction history
+        let jenisLabel = "Botol Plastik";
+        if (state.currentWasteType === 'kertas') jenisLabel = "Kertas Bekas";
+        if (state.currentWasteType === 'kaleng') jenisLabel = "Kaleng Alumunium";
+        if (state.currentWasteType === 'kardus') jenisLabel = "Kardus / Karton";
+
+        state.history.unshift({
+            id: Date.now(),
+            jenis: jenisLabel,
+            berat: weight,
+            poin: pointsEarned,
+            tanggal: "Baru Saja"
+        });
+
+        // 3. Update school-wide metrics (Impact Simulation)
+        state.globalImpact.totalTrash += weight;
+        state.globalImpact.trees += (weight * 0.017); // 1kg recycled saves roughly 0.017 of a standard small tree estimation
+        state.globalImpact.co2 += (weight * 0.25); // 0.25kg CO2 offset per kg
+        state.globalImpact.water += Math.round(weight * 20); // 20 Liters saved per kg
+
+        // Check badge achievements
+        evaluateAndRewardBadges();
+
+        // 4. Update Leaderboard Syncing
+        state.leaderboardStudents.forEach(student => {
+            if (student.name === state.user.name) {
+                student.poin = state.user.points;
+            }
+        });
+        state.leaderboardStudents.sort((a, b) => b.poin - a.poin);
+        // Recalculate rank
+        state.leaderboardStudents.forEach((student, index) => {
+            student.rank = index + 1;
+        });
+
+        // Save progress & Re-render
+        renderAllStateData();
+        showToast(`✅ Setoran Berhasil! +${pointsEarned} Poin & +${xpEarned} XP ditambahkan.`);
+        
+        // Reset weight input
+        weightInput.value = "1.5";
+        calculateRealtimePoints();
+
+        // Navigate back to Home
+        setTimeout(() => {
+            switchScreen('home');
+        }, 1200);
+    }
+
+    // BADGES: Badges Unlock Engine
+    function evaluateAndRewardBadges() {
+        if (state.user.totalTrash > 10 && !state.user.badges.includes("Sahabat Lingkungan")) {
+            state.user.badges.push("Sahabat Lingkungan");
+            showToast("🏆 Lencana Baru Terbuka: Sahabat Lingkungan!");
+        }
+        if (state.user.totalTrash > 25 && !state.user.badges.includes("Pahlawan Daur Ulang")) {
+            state.user.badges.push("Pahlawan Daur Ulang");
+            showToast("🏆 Lencana Baru Terbuka: Pahlawan Daur Ulang!");
+        }
+        if (state.user.totalTrash > 50 && !state.user.badges.includes("Penjaga Bumi")) {
+            state.user.badges.push("Penjaga Bumi");
+            showToast("🏆 Lencana Baru Terbuka: Penjaga Bumi!");
+        }
+        if (state.user.points >= 5000 && !state.user.badges.includes("Eco Champion")) {
+            state.user.badges.push("Eco Champion");
+            showToast("🏆 Lencana Baru Terbuka: Eco Champion!");
+        }
+    }
+
+    function updateBadgeUI() {
+        // Sahabat Lingkungan UI sync
+        if (state.user.badges.includes("Sahabat Lingkungan")) {
+            document.getElementById('badge-sahabat-card').classList.remove('opacity-60');
+            document.getElementById('badge-sahabat-status').innerText = "Aktif";
+            document.getElementById('badge-sahabat-status').className = "text-[9px] bg-sky-100 text-sky-800 px-2 py-0.5 rounded-full font-bold";
+        }
+        // Pahlawan UI sync
+        if (state.user.badges.includes("Pahlawan Daur Ulang")) {
+            document.getElementById('badge-pahlawan-card').classList.remove('opacity-60', 'bg-slate-50');
+            document.getElementById('badge-pahlawan-card').classList.add('bg-white');
+            document.getElementById('badge-pahlawan-status').innerText = "Aktif";
+            document.getElementById('badge-pahlawan-status').className = "text-[9px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full font-bold";
+            document.getElementById('badge-pahlawan-icon-container').className = "w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center border border-amber-200";
+            document.getElementById('badge-pahlawan-icon').className = "fa-solid fa-shield-halved text-2xl text-amber-600";
+        }
+        // Penjaga Bumi UI sync
+        if (state.user.badges.includes("Penjaga Bumi")) {
+            document.getElementById('badge-bumi-card').classList.remove('opacity-60', 'bg-slate-50');
+            document.getElementById('badge-bumi-card').classList.add('bg-white');
+            document.getElementById('badge-bumi-status').innerText = "Aktif";
+            document.getElementById('badge-bumi-status').className = "text-[9px] bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-full font-bold";
+            document.getElementById('badge-bumi-icon-container').className = "w-12 h-12 rounded-full bg-indigo-50 flex items-center justify-center border border-indigo-200";
+            document.getElementById('badge-bumi-icon').className = "fa-solid fa-earth-americas text-2xl text-indigo-600";
+        }
+        // Eco Champion UI sync
+        if (state.user.badges.includes("Eco Champion")) {
+            document.getElementById('badge-champion-card').classList.remove('opacity-60', 'bg-slate-50');
+            document.getElementById('badge-champion-card').classList.add('bg-white');
+            document.getElementById('badge-champion-status').innerText = "Aktif";
+            document.getElementById('badge-champion-status').className = "text-[9px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-bold";
+            document.getElementById('badge-champion-icon-container').className = "w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center border border-emerald-200";
+            document.getElementById('badge-champion-icon').className = "fa-solid fa-crown text-2xl text-emerald-600";
+        }
+    }
+
+    // CLAM: Reward Store Logic
+    function redeemReward(name, price) {
+        if (state.user.points < price) {
+            showToast(`⚠️ Koin tidak cukup! Sisa koin Anda: ${state.user.points} Pts. Silakan setor sampah lagi.`);
+            return;
+        }
+
+        state.user.points -= price;
+        renderAllStateData();
+        showToast(`🎁 Selamat! Anda berhasil menukar koin dengan "${name}". Tunjukkan bukti ini ke guru kelas.`);
+    }
+
+    // RENDER: Dynamic History List
+    function renderHistory() {
+        const container = document.getElementById('history-container');
+        container.innerHTML = "";
+
+        state.history.forEach(item => {
+            let iconClass = "fa-bottle-water text-emerald-600";
+            let bgClass = "bg-emerald-50 border-emerald-100";
+            if (item.jenis.includes("Kertas")) { iconClass = "fa-newspaper text-sky-600"; bgClass = "bg-sky-50 border-sky-100"; }
+            if (item.jenis.includes("Kaleng")) { iconClass = "fa-prescription-bottle text-amber-600"; bgClass = "bg-amber-50 border-amber-100"; }
+            if (item.jenis.includes("Kardus")) { iconClass = "fa-box-open text-orange-600"; bgClass = "bg-orange-50 border-orange-100"; }
+
+            container.innerHTML += `
+                <div class="flex items-center justify-between p-2.5 rounded-xl border ${bgClass} text-xs">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg flex items-center justify-center bg-white border border-slate-100">
+                            <i class="fa-solid ${iconClass}"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800">${item.jenis}</p>
+                            <p class="text-[9px] text-slate-400">${item.tanggal} • ${item.berat} Kg</p>
+                        </div>
+                    </div>
+                    <span class="text-[10px] text-emerald-600 font-extrabold">+${item.poin} Poin</span>
+                </div>
+            `;
+        });
+    }
+
+    // TAB: Leaderboard System
+    function setLeaderboardTab(tab) {
+        state.currentLeaderboardTab = tab;
+        
+        const tabSiswa = document.getElementById('tab-lead-siswa');
+        const tabKelas = document.getElementById('tab-lead-kelas');
+
+        if (tab === 'siswa') {
+            tabSiswa.className = "flex-1 bg-white text-emerald-700 py-1.5 rounded-lg font-bold transition shadow-sm";
+            tabKelas.className = "flex-1 text-white py-1.5 rounded-lg font-semibold transition";
+        } else {
+            tabKelas.className = "flex-1 bg-white text-emerald-700 py-1.5 rounded-lg font-bold transition shadow-sm";
+            tabSiswa.className = "flex-1 text-white py-1.5 rounded-lg font-semibold transition";
+        }
+
+        renderLeaderboard();
+    }
+
+    function renderLeaderboard() {
+        const listContainer = document.getElementById('leaderboard-list');
+        listContainer.innerHTML = "";
+
+        if (state.currentLeaderboardTab === 'siswa') {
+            state.leaderboardStudents.forEach(item => {
+                let badgeStyle = "background-color: #f1f5f9; color: #475569; border: 1px solid #e2e8f0;";
+                if (item.rank === 1) badgeStyle = "background-color: #FFF8E1; color: #b45309; border: 1px solid #fde68a;";
+                if (item.rank === 2) badgeStyle = "background-color: #F5F5F5; color: #4b5563; border: 1px solid #e5e7eb;";
+                if (item.rank === 3) badgeStyle = "background-color: #FFF3E0; color: #c2410c; border: 1px solid #fed7aa;";
+
+                let isSelf = item.name === state.user.name;
+
+                listContainer.innerHTML += `
+                    <div class="flex items-center justify-between p-2 rounded-xl text-xs transition bg-purple-100 border border-purple-300 ${isSelf ? 'ring-2 ring-purple-500 bg-purple-200' : ''}">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full flex items-center justify-center font-extrabold text-[10px]" style="${badgeStyle}">${item.rank}</span>
+                            <div>
+                                <p class="font-bold text-slate-800 flex items-center gap-1">
+                                    ${item.name} 
+                                    ${isSelf ? '<span class="text-[8px] bg-purple-600 text-white px-1.5 py-0.2 rounded">Anda</span>' : ''}
+                                </p>
+                                <p class="text-[9px] text-slate-400">Kelas ${item.kelas}</p>
+                            </div>
+                        </div>
+                        <span class="font-black text-slate-700 text-right">${item.poin} <span class="text-[9px] font-normal text-slate-400">Pts</span></span>
+                    </div>
+                `;
+            });
+        } else {
+            state.leaderboardClasses.forEach(item => {
+                let badgeStyle = "background-color: #f1f5f9; color: #475569; border: 1px solid #e2e8f0;";
+                if (item.rank === 1) badgeStyle = "background-color: #FFF8E1; color: #b45309; border: 1px solid #fde68a;";
+                if (item.rank === 2) badgeStyle = "background-color: #F5F5F5; color: #4b5563; border: 1px solid #e5e7eb;";
+                if (item.rank === 3) badgeStyle = "background-color: #FFF3E0; color: #c2410c; border: 1px solid #fed7aa;";
+
+                listContainer.innerHTML += `
+                    <div class="flex items-center justify-between p-2 rounded-xl text-xs">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full flex items-center justify-center font-extrabold text-[10px]" style="${badgeStyle}">${item.rank}</span>
+                            <div>
+                                <p class="font-bold text-slate-800">Kelas ${item.class}</p>
+                                <p class="text-[9px] text-slate-400">Total sampah: ${item.weight}</p>
+                            </div>
+                        </div>
+                        <span class="font-black text-slate-700">${item.poin} <span class="text-[9px] font-normal text-slate-400">Pts</span></span>
+                    </div>
+                `;
+            });
+        }
+    }
+
+    // TOAST / PUSH NOTIFICATION SYSTEM
+    function triggerNotification() {
+        const tips = [
+            "Membuang botol sembarangan merusak ekosistem! Setor sekarang untuk poin ganda.",
+            "Tantangan Harian: Setor Kaleng Alumunium hari ini berhadiah bonus +50 XP!",
+            "Kardus bekas di laci kelas? Yuk kumpulkan bersama kelasmu untuk puncaki klasemen!",
+            "Koin kamu hampir cukup untuk menebus buku tulis daur ulang! Tinggal dikit lagi.",
+            "Setiap lembar kertas yang didaur ulang bernilai kebersihan bumi kita!"
+        ];
+        const randomTip = tips[Math.floor(Math.random() * tips.length)];
+        showToast(randomTip);
+    }
+
+    function showToast(message) {
+        document.getElementById('toast-message').innerText = message;
+        document.getElementById('notif-dot').classList.remove('hidden');
+        
+        const toast = document.getElementById('phone-toast');
+        toast.classList.remove('hidden');
+        
+        // Auto hide after 4.5 seconds
+        setTimeout(() => {
+            closeToast();
+        }, 4500);
+    }
+
+    function closeToast() {
+        document.getElementById('phone-toast').classList.add('hidden');
+    }
+
+    // Analytics Chart setup using Chart.js inside Emulator
+    function initChart() {
+        const ctx = document.getElementById('chart-user-deposits');
+        if (!ctx) return;
+
+        // Destroy previous instance to avoid layout leak/recreation crash
+        if (chartInstance) {
+            chartInstance.destroy();
+        }
+
+        // Generate simple labels matching user last history deposits
+        const labels = ['Kaleng', 'Kertas', 'Botol', 'Kardus', 'Plastik'];
+        const dataValues = [1.2, 5.0, 2.5, 3.2, 4.5];
+
+        chartInstance = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Kontribusi Sampah (Kg)',
+                    data: dataValues,
+                    borderColor: '#10b981', // emerald-500
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.4,
+                    pointBackgroundColor: '#0284c7' // sky-600
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#f1f5f9'
+                        },
+                        ticks: {
+                            font: {
+                                size: 8
+                            }
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            font: {
+                                size: 8
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    }
+</script>
+</body>
+</html>
